@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-container": "#39b8fd", "on-error": "#ffffff", "on-primary-fixed-variant": "#8c1900", "on-surface-variant": "#59413c", "surface-container-low": "#f2f3ff", "error-container": "#ffdad6", "primary-container": "#ff6b4a", "tertiary-fixed-dim": "#4edea3", "on-tertiary-container": "#003b26", "surface-container-high": "#e2e7ff", "on-primary-container": "#661000", "on-secondary": "#ffffff", "tertiary-fixed": "#6ffbbe", "surface-bright": "#faf8ff", "background": "#faf8ff", "surface": "#faf8ff", "surface-tint": "#ae3115", "on-secondary-fixed": "#001e2f", "on-tertiary-fixed": "#002113", "outline-variant": "#e1bfb8", "inverse-on-surface": "#eef0ff", "surface-dim": "#d2d9f4", "on-background": "#131b2e", "inverse-primary": "#ffb4a3", "on-surface": "#131b2e", "tertiary-container": "#00b07a", "secondary": "#006591", "primary-fixed": "#ffdad2", "primary": "#ae3115", "on-primary-fixed": "#3d0600", "on-error-container": "#93000a", "surface-container": "#eaedff", "primary-fixed-dim": "#ffb4a3", "tertiary": "#006c49", "on-tertiary-fixed-variant": "#005236", "secondary-fixed-dim": "#89ceff", "outline": "#8d716a", "on-secondary-container": "#004666", "inverse-surface": "#283044", "surface-container-highest": "#dae2fd", "on-primary": "#ffffff", "on-tertiary": "#ffffff", "surface-variant": "#dae2fd", "on-secondary-fixed-variant": "#004c6e", "surface-container-lowest": "#ffffff", "error": "#ba1a1a", "secondary-fixed": "#c9e6ff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "space-xl": "2.5rem", "gutter": "1.5rem", "margin": "2rem", "space-md": "1rem", "space-sm": "0.5rem", "margin-mobile": "1rem", "gutter-mobile": "1rem", "space-xs": "0.25rem" }, "fontFamily": { "body-sm": [ "Plus Jakarta Sans" ], "label-md": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "headline-md": [ "Plus Jakarta Sans" ], "body-lg": [ "Plus Jakarta Sans" ], "body-md": [ "Plus Jakarta Sans" ], "label-caps": [ "Plus Jakarta Sans" ], "headline-sm": [ "Plus Jakarta Sans" ], "display-hero-mobile": [ "Plus Jakarta Sans" ], "label-lg": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ], "display-hero": [ "Plus Jakarta Sans" ] }, "fontSize": { "body-sm": [ "0.875rem", { "lineHeight": "1.25rem", "fontWeight": "400" } ], "label-md": [ "0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.02em", "fontWeight": "600" } ], "headline-lg-mobile": [ "1.75rem", { "lineHeight": "2.25rem", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "headline-md": [ "1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.75rem", "fontWeight": "400" } ], "body-md": [ "1rem", { "lineHeight": "1.5rem", "fontWeight": "400" } ], "label-caps": [ "0.6875rem", { "lineHeight": "0.875rem", "letterSpacing": "0.08em", "fontWeight": "700" } ], "headline-sm": [ "1.25rem", { "lineHeight": "1.75rem", "fontWeight": "600" } ], "display-hero-mobile": [ "2.25rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.02em", "fontWeight": "800" } ], "label-lg": [ "0.875rem", { "lineHeight": "1.25rem", "letterSpacing": "0.01em", "fontWeight": "600" } ], "headline-lg": [ "2.25rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "display-hero": [ "3.5rem", { "lineHeight": "4rem", "letterSpacing": "-0.03em", "fontWeight": "800" } ] } } } };</script><title>AlharamTravels</title><link href="styles.css" rel="stylesheet"/></head><body class="bg-surface font-body-md text-body-md text-on-surface"><header class="fixed top-0 left-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,23,42,0.04)]"><div class="h-20 max-w-7xl mx-auto px-gutter flex items-center justify-between"><a class="flex items-center gap-space-sm group" data-path="tickets-trains" href="tickets.html"><img alt="AlharamTravels Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwBClW_HIu97v3NgThVv6zCiYpxyQR6t2w9WMjZB5LGxcTCRPz_a-JbJvX3C2pTvCTAe1woZZ1Waa2XYsbJ5OqFVoUfb5DZkFR-wxas5w0gOakSFO3S1B3-3-O0g85phD0_13c2WGBq8x-vi5DGUCTydggltvH2JbHcU7YJF-NEKNyORTn2aDCCPKw7Emei29HDZpCHMFtMZPcquyjPTGym8oR3aYHptJrMo-dsKt5"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface leading-tight tracking-tight">AlharamTravels</span><span class="font-label-caps text-label-caps text-primary tracking-wide">Varanasi's Trusted Booking Desk</span></div></a><nav class="hidden md:flex items-center gap-space-md" data-active-classes="bg-primary-container text-on-primary font-bold rounded-xl"><a class="px-space-md py-space-xs rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="tickets-trains" href="tickets.html">Tickets (Trains)</a><a class="px-space-md py-space-xs rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="flights" href="home.html">Flights</a><a class="px-space-md py-space-xs rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="my-inquiries" href="inquiry.html">My Inquiries</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center px-space-md py-space-xs rounded-full font-label-lg text-label-lg text-on-surface-variant bg-surface-container-low hover:bg-surface-container hover:text-on-surface transition-all" data-path="login" href="auth.html">Login / Sign Up</a><div class="flex items-center gap-space-xs pl-space-xs py-space-xs pr-space-sm rounded-full bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6nksvlS3tWFzlYWwmJ81TpCjSx6CwxlihKJu8rM2v9hEVuM7FtT_qEP_-XHmQntBy5NT1vLzRH9cvyY9r28Ky35M93_rChcnBF6gLl_g7zvZ5O_R6liTdUIfkpJ5PUmqSQqXQ75nWMltaJi1zGZVUcJ9NC5cDQvXJ5CCEeEXEiQj6PDcCdtfYFu8copMF5s3aqSIGd3xni86pP_hz_hPWM2mge5uGLnbEW1JFQ4qf"/><span class="material-symbols-outlined text-on-surface-variant text-body-md">expand_more</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Top Ambient Banner / Hero Section -->
+<section class="relative w-full bg-gradient-to-b from-secondary-fixed via-surface-container-low to-surface pt-12 pb-24 px-gutter overflow-hidden">
+<!-- Subtle Ambient Glow -->
+<div class="absolute -top-24 right-1/4 w-96 h-96 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -left-20 w-80 h-80 rounded-full bg-primary-fixed/25 blur-3xl pointer-events-none"></div>
+<div class="max-w-5xl mx-auto flex flex-col items-center text-center relative z-10">
+<!-- Trust Badges Bar -->
+<div class="inline-flex flex-wrap items-center justify-center gap-space-xs sm:gap-space-sm mb-space-md p-1.5 rounded-full bg-surface-container-lowest/80 shadow-sm backdrop-blur-md">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-primary-fixed/50 font-label-md text-label-md text-on-primary-fixed">
+<span class="material-symbols-outlined text-sm text-primary">bolt</span>
+          IRCTC Authorized Support
+        </span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-high/60 font-label-md text-label-md text-secondary">
+<span class="material-symbols-outlined text-sm text-secondary">verified_user</span>
+          100% Secure Refunds
+        </span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-tertiary-fixed/60 font-label-md text-label-md text-on-tertiary-container">
+<span class="material-symbols-outlined text-sm text-tertiary">chat</span>
+          Instant WhatsApp Booking
+        </span>
+</div>
+<!-- Hero Typography -->
+<h1 class="font-display-hero text-headline-lg sm:text-display-hero text-on-surface tracking-tight leading-tight max-w-3xl">
+        Your Journey, Made Simpler
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-space-sm">
+        Effortless IRCTC train bookings, Tatkal queue facilitation, and guaranteed ticket verification directly to your WhatsApp desk in minutes.
+      </p>
+</div>
+</section>
+<!-- Interactive Floating Booking Bar -->
+<section class="max-w-5xl mx-auto w-full px-gutter -mt-14 relative z-30">
+<div class="w-full bg-surface-container-lowest rounded-2xl shadow-xl p-space-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md items-center">
+<!-- From Station -->
+<div class="lg:col-span-3 flex flex-col p-3 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors relative group">
+<span class="font-label-caps text-label-caps text-secondary font-bold uppercase tracking-wider">From Station</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-primary text-xl">trip_origin</span>
+<input class="w-full bg-transparent font-headline-sm text-headline-sm text-on-surface font-bold focus:outline-none" id="input-from-code" type="text" value="BSB - Varanasi Jn"/>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant pl-7 truncate" id="input-from-name">Varanasi Cantt (UP)</span>
+</div>
+<!-- Swap Interactive Button -->
+<div class="lg:col-span-1 flex justify-center -my-2 lg:my-0">
+<button aria-label="Swap Origin and Destination" class="w-10 h-10 rounded-full bg-surface-container-lowest shadow-md flex items-center justify-center text-secondary hover:text-primary hover:rotate-180 transition-all duration-300" id="btn-swap-stations" type="button">
+<span class="material-symbols-outlined text-xl">sync_alt</span>
+</button>
+</div>
+<!-- To Station -->
+<div class="lg:col-span-3 flex flex-col p-3 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="font-label-caps text-label-caps text-secondary font-bold uppercase tracking-wider">To Station</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-tertiary-container text-xl">location_on</span>
+<input class="w-full bg-transparent font-headline-sm text-headline-sm text-on-surface font-bold focus:outline-none" id="input-to-code" type="text" value="HWH - Howrah Jn"/>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant pl-7 truncate" id="input-to-name">Kolkata Howrah Terminal</span>
+</div>
+<!-- Date Selector & Quick Pills -->
+<div class="lg:col-span-3 flex flex-col p-3 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="font-label-caps text-label-caps text-secondary font-bold uppercase tracking-wider">Departure Date</span>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-secondary text-xl">calendar_month</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold" id="label-departure-date">Tomorrow, 25 Oct</span>
+</div>
+<div class="flex items-center gap-1.5 mt-2">
+<button class="date-pill px-2 py-0.5 rounded-full text-xs font-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface transition-all" data-date="Today, 24 Oct" type="button">Today</button>
+<button class="date-pill px-2 py-0.5 rounded-full text-xs font-label-md bg-secondary text-on-secondary shadow-sm transition-all" data-date="Tomorrow, 25 Oct" type="button">Tomorrow</button>
+<button class="date-pill px-2 py-0.5 rounded-full text-xs font-label-md bg-surface-container-lowest text-on-surface-variant hover:text-on-surface transition-all" data-date="Mon, 27 Oct" type="button">+2 Days</button>
+</div>
+</div>
+<!-- Search Submit Action -->
+<div class="lg:col-span-2 flex items-stretch">
+<button class="w-full py-4 px-4 rounded-xl bg-primary-container text-on-primary font-headline-sm text-label-lg flex items-center justify-center gap-2 shadow-md hover:bg-primary transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0" id="btn-trigger-search" type="button">
+<span class="material-symbols-outlined text-xl">train</span>
+<span>SEARCH</span>
+</button>
+</div>
+</div>
+<!-- Quick Route Pills Under Search -->
+<div class="flex flex-wrap items-center gap-2 pt-4 mt-4 border-t border-surface-container/60">
+<span class="font-label-caps text-label-caps text-on-surface-variant mr-1">POPULAR ROUTES:</span>
+<button class="quick-route-chip px-3 py-1 rounded-full bg-surface-container-low hover:bg-secondary-fixed text-xs font-label-lg text-secondary transition-colors" data-from="BSB - Varanasi Jn" data-from-desc="Varanasi Cantt (UP)" data-to="HWH - Howrah Jn" data-to-desc="Kolkata Howrah Terminal" type="button">
+          BSB ⇌ HWH (Varanasi - Howrah)
+        </button>
+<button class="quick-route-chip px-3 py-1 rounded-full bg-surface-container-low hover:bg-secondary-fixed text-xs font-label-lg text-secondary transition-colors" data-from="BSB - Varanasi Jn" data-from-desc="Varanasi Cantt (UP)" data-to="NDLS - New Delhi" data-to-desc="New Delhi Superfast Terminal" type="button">
+          BSB ⇌ NDLS (Varanasi - New Delhi)
+        </button>
+<button class="quick-route-chip px-3 py-1 rounded-full bg-surface-container-low hover:bg-secondary-fixed text-xs font-label-lg text-secondary transition-colors" data-from="DDU - Pt Deen Dayal" data-from-desc="Mughalsarai Junction" data-to="CSMT - Mumbai CSMT" data-to-desc="Chhatrapati Shivaji Maharaj Term." type="button">
+          DDU ⇌ CSMT (Pt. Deen Dayal - Mumbai)
+        </button>
+<button class="quick-route-chip px-3 py-1 rounded-full bg-surface-container-low hover:bg-secondary-fixed text-xs font-label-lg text-secondary transition-colors" data-from="BSB - Varanasi Jn" data-from-desc="Varanasi Cantt (UP)" data-to="LTT - Mumbai LTT" data-to-desc="Lokmanya Tilak Terminus" type="button">
+          BSB ⇌ LTT (Varanasi - Lokmanya Tilak)
+        </button>
+</div>
+</div>
+</section>
+<!-- Live Results & Availability Feeds -->
+<main class="max-w-5xl mx-auto w-full px-gutter pt-12 pb-16 flex flex-col gap-space-lg">
+<!-- Results Header -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md text-on-surface">Available Trains</h2>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed font-label-md text-label-md text-on-secondary-fixed" id="results-count-badge">
+            3 Trains Direct
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="results-route-summary">
+          Showing real-time seat availability for <span class="font-bold text-on-surface">Varanasi (BSB) ➔ Howrah (HWH)</span>
+</p>
+</div>
+<!-- Quota Filter -->
+<div class="flex items-center gap-1.5 p-1 rounded-full bg-surface-container">
+<button class="quota-pill px-3 py-1 rounded-full bg-surface-container-lowest font-label-md text-label-md text-on-surface shadow-sm" type="button">General Quota</button>
+<button class="quota-pill px-3 py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface" type="button">Tatkal Desk</button>
+<button class="quota-pill px-3 py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface" type="button">Ladies</button>
+</div>
+</div>
+<!-- Realistic Train Results Cards -->
+<div class="flex flex-col gap-space-md" id="trains-container">
+<!-- Train Card 1 -->
+<div class="train-card bg-surface-container-lowest rounded-2xl shadow-sm hover:shadow-md transition-all p-space-lg flex flex-col gap-space-md">
+<!-- Top Train Metadata -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl">directions_railway</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">12382 Poorva Express</span>
+<span class="px-2 py-0.5 rounded text-xs font-label-caps bg-surface-container text-on-surface-variant">SUPERFAST</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Runs on: <span class="font-bold text-secondary">M · T · W · T · F · S · S</span> (All 7 Days)
+              </p>
+</div>
+</div>
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="flex items-center gap-1 bg-surface-container-low px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm text-tertiary">check_circle</span>
+              Punctuality: 94%
+            </span>
+<span class="bg-surface-container-low px-2.5 py-1 rounded-full">Departs Platform 1</span>
+</div>
+</div>
+<!-- Schedule Vector Row -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center bg-surface-container-low/50 p-4 rounded-xl">
+<div class="md:col-span-3">
+<div class="font-display-hero-mobile text-headline-md text-on-surface font-extrabold leading-none">18:50</div>
+<div class="font-label-lg text-label-lg text-on-surface mt-1">BSB - Varanasi Jn</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Fri, 25 Oct</div>
+</div>
+<div class="md:col-span-6 flex flex-col items-center justify-center px-2">
+<span class="font-label-md text-label-md text-on-surface-variant mb-1">13 hrs 15 mins (Non-Stop Overnight)</span>
+<div class="w-full flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-primary shrink-0"></div>
+<div class="h-0.5 w-full bg-secondary-fixed relative">
+<div class="absolute -top-1.5 left-1/2 -translate-x-1/2 bg-surface-container-lowest px-1.5 rounded text-[10px] text-secondary font-bold">7 stops</div>
+</div>
+<div class="w-2.5 h-2.5 rounded-full bg-tertiary shrink-0"></div>
+</div>
+<span class="font-label-caps text-label-caps text-secondary mt-1">Direct via Patna Jn &amp; Asansol</span>
+</div>
+<div class="md:col-span-3 text-left md:text-right">
+<div class="font-display-hero-mobile text-headline-md text-on-surface font-extrabold leading-none">08:05</div>
+<div class="font-label-lg text-label-lg text-on-surface mt-1">HWH - Howrah Jn</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Sat, 26 Oct (+1 day)</div>
+</div>
+</div>
+<!-- Class Selection & Real-Time Fare Chips -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-md pt-2">
+<div class="flex flex-wrap gap-2 items-center">
+<!-- Sleeper -->
+<button class="class-selector-chip group flex flex-col items-start px-3 py-2 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow transition-all text-left" data-class="Sleeper (SL)" data-fare="₹385" data-status="WL 12" data-train="12382 Poorva Express" type="button">
+<div class="flex items-center justify-between w-full gap-3">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">SL</span>
+<span class="text-xs font-bold text-error">WL 12</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">₹385</span>
+</button>
+<!-- 3 AC -->
+<button class="class-selector-chip active-chip flex flex-col items-start px-3 py-2 rounded-xl bg-secondary-fixed/50 shadow-sm transition-all text-left" data-class="AC 3 Tier (3A)" data-fare="₹1,020" data-status="AVL 48" data-train="12382 Poorva Express" type="button">
+<div class="flex items-center justify-between w-full gap-3">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">3A</span>
+<span class="text-xs font-bold text-tertiary">AVL 48</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold mt-0.5">₹1,020</span>
+</button>
+<!-- 2 AC -->
+<button class="class-selector-chip flex flex-col items-start px-3 py-2 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow transition-all text-left" data-class="AC 2 Tier (2A)" data-fare="₹1,460" data-status="AVL 14" data-train="12382 Poorva Express" type="button">
+<div class="flex items-center justify-between w-full gap-3">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">2A</span>
+<span class="text-xs font-bold text-tertiary">AVL 14</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">₹1,460</span>
+</button>
+<!-- 1 AC -->
+<button class="class-selector-chip flex flex-col items-start px-3 py-2 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow transition-all text-left" data-class="AC 1st Class (1A)" data-fare="₹2,450" data-status="AVL 04" data-train="12382 Poorva Express" type="button">
+<div class="flex items-center justify-between w-full gap-3">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">1A</span>
+<span class="text-xs font-bold text-tertiary">AVL 04</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">₹2,450</span>
+</button>
+</div>
+<!-- WhatsApp Primary Action -->
+<a class="shrink-0 px-5 py-3 rounded-xl bg-tertiary text-on-tertiary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md hover:bg-on-tertiary-fixed-variant transition-all hover:scale-[1.02] active:scale-95" href="https://wa.me/919278153247?text=Hello%20AlharamTravels%2C%20I%20want%20to%20book%2012382%20Poorva%20Express%20from%20Varanasi%20to%20Howrah.%20Coach%3A%203A%20(AVL%2048).%20Fare%3A%20%E2%82%B91%2C020." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg">chat</span>
+<span>Book on WhatsApp</span>
+</a>
+</div>
+</div>
+<!-- Train Card 2 -->
+<div class="train-card bg-surface-container-lowest rounded-2xl shadow-sm hover:shadow-md transition-all p-space-lg flex flex-col gap-space-md">
+<!-- Top Train Metadata -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-2xl">directions_railway</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">12334 Vibhuti Express</span>
+<span class="px-2 py-0.5 rounded text-xs font-label-caps bg-surface-container text-on-surface-variant">MAIL EXPRESS</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Runs: <span class="font-bold text-secondary">Daily (All Days)</span> · Fast Pilgrim Transit
+              </p>
+</div>
+</div>
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="flex items-center gap-1 bg-surface-container-low px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm text-tertiary">check_circle</span>
+              Punctuality: 91%
+            </span>
+<span class="bg-surface-container-low px-2.5 py-1 rounded-full">Platform 4</span>
+</div>
+</div>
+<!-- Schedule Vector Row -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center bg-surface-container-low/50 p-4 rounded-xl">
+<div class="md:col-span-3">
+<div class="font-display-hero-mobile text-headline-md text-on-surface font-extrabold leading-none">18:00</div>
+<div class="font-label-lg text-label-lg text-on-surface mt-1">BSB - Varanasi Jn</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Fri, 25 Oct</div>
+</div>
+<div class="md:col-span-6 flex flex-col items-center justify-center px-2">
+<span class="font-label-md text-label-md text-on-surface-variant mb-1">13 hrs 40 mins</span>
+<div class="w-full flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-primary shrink-0"></div>
+<div class="h-0.5 w-full bg-secondary-fixed relative">
+<div class="absolute -top-1.5 left-1/2 -translate-x-1/2 bg-surface-container-lowest px-1.5 rounded text-[10px] text-secondary font-bold">14 stops</div>
+</div>
+<div class="w-2.5 h-2.5 rounded-full bg-tertiary shrink-0"></div>
+</div>
+<span class="font-label-caps text-label-caps text-secondary mt-1">Via Buxar, Ara &amp; Barddhaman</span>
+</div>
+<div class="md:col-span-3 text-left md:text-right">
+<div class="font-display-hero-mobile text-headline-md text-on-surface font-extrabold leading-none">07:40</div>
+<div class="font-label-lg text-label-lg text-on-surface mt-1">HWH - Howrah Jn</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Sat, 26 Oct (+1 day)</div>
+</div>
+</div>
+<!-- Class Selection & Real-Time Fare Chips -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-md pt-2">
+<div class="flex flex-wrap gap-2 items-center">
+<!-- Sleeper -->
+<button class="class-selector-chip active-chip flex flex-col items-start px-3 py-2 rounded-xl bg-secondary-fixed/50 shadow-sm transition-all text-left" data-class="Sleeper (SL)" data-fare="₹370" data-status="AVL 86" data-train="12334 Vibhuti Express" type="button">
+<div class="flex items-center justify-between w-full gap-3">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">SL</span>
+<span class="text-xs font-bold text-tertiary">AVL 86</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold mt-0.5">₹370</span>
+</button>
+<!-- 3 AC -->
+<button class="class-selector-chip flex flex-col items-start px-3 py-2 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow transition-all text-left" data-class="AC 3 Tier (3A)" data-fare="₹980" data-status="AVL 22" data-train="12334 Vibhuti Express" type="button">
+<div class="flex items-center justify-between w-full gap-3">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">3A</span>
+<span class="text-xs font-bold text-tertiary">AVL 22</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">₹980</span>
+</button>
+<!-- 2 AC -->
+<button class="class-selector-chip flex flex-col items-start px-3 py-2 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow transition-all text-left" data-class="AC 2 Tier (2A)" data-fare="₹1,390" data-status="AVL 08" data-train="12334 Vibhuti Express" type="button">
+<div class="flex items-center justify-between w-full gap-3">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">2A</span>
+<span class="text-xs font-bold text-tertiary">AVL 08</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">₹1,390</span>
+</button>
+</div>
+<!-- WhatsApp Primary Action -->
+<a class="shrink-0 px-5 py-3 rounded-xl bg-tertiary text-on-tertiary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md hover:bg-on-tertiary-fixed-variant transition-all hover:scale-[1.02] active:scale-95" href="https://wa.me/919278153247?text=Hello%20AlharamTravels%2C%20I%20want%20to%20book%2012334%20Vibhuti%20Express%20from%20Varanasi%20to%20Howrah.%20Coach%3A%20SL%20(AVL%2086).%20Fare%3A%20%E2%82%B9370." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg">chat</span>
+<span>Book on WhatsApp</span>
+</a>
+</div>
+</div>
+<!-- Train Card 3 -->
+<div class="train-card bg-surface-container-lowest rounded-2xl shadow-sm hover:shadow-md transition-all p-space-lg flex flex-col gap-space-md">
+<!-- Top Train Metadata -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-2xl">electric_bolt</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">12559 Shiv Ganga Express</span>
+<span class="px-2 py-0.5 rounded text-xs font-label-caps bg-primary-fixed/60 text-on-primary-fixed">FLAGSHIP SUPERFAST</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Runs: <span class="font-bold text-secondary">Daily</span> · Dedicated Kashi-Capital Link
+              </p>
+</div>
+</div>
+<div class="flex items-center gap-2 text-xs font-label-md text-on-surface-variant">
+<span class="flex items-center gap-1 bg-surface-container-low px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm text-tertiary">verified</span>
+              Top Priority Route
+            </span>
+<span class="bg-surface-container-low px-2.5 py-1 rounded-full">Platform 8</span>
+</div>
+</div>
+<!-- Schedule Vector Row -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center bg-surface-container-low/50 p-4 rounded-xl">
+<div class="md:col-span-3">
+<div class="font-display-hero-mobile text-headline-md text-on-surface font-extrabold leading-none">22:15</div>
+<div class="font-label-lg text-label-lg text-on-surface mt-1">BSB - Varanasi Jn</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Fri, 25 Oct</div>
+</div>
+<div class="md:col-span-6 flex flex-col items-center justify-center px-2">
+<span class="font-label-md text-label-md text-on-surface-variant mb-1">10 hrs 10 mins (Direct Overnight)</span>
+<div class="w-full flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-primary shrink-0"></div>
+<div class="h-0.5 w-full bg-secondary-fixed relative">
+<div class="absolute -top-1.5 left-1/2 -translate-x-1/2 bg-surface-container-lowest px-1.5 rounded text-[10px] text-secondary font-bold">2 stops</div>
+</div>
+<div class="w-2.5 h-2.5 rounded-full bg-tertiary shrink-0"></div>
+</div>
+<span class="font-label-caps text-label-caps text-secondary mt-1">Fastest Non-Rajdhani via Kanpur Central</span>
+</div>
+<div class="md:col-span-3 text-left md:text-right">
+<div class="font-display-hero-mobile text-headline-md text-on-surface font-extrabold leading-none">08:25</div>
+<div class="font-label-lg text-label-lg text-on-surface mt-1">NDLS - New Delhi</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Sat, 26 Oct (+1 day)</div>
+</div>
+</div>
+<!-- Class Selection & Real-Time Fare Chips -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-space-md pt-2">
+<div class="flex flex-wrap gap-2 items-center">
+<!-- 3 AC -->
+<button class="class-selector-chip flex flex-col items-start px-3 py-2 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow transition-all text-left" data-class="AC 3 Tier (3A)" data-fare="₹1,120" data-status="RAC 06" data-train="12559 Shiv Ganga Express" type="button">
+<div class="flex items-center justify-between w-full gap-3">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">3A</span>
+<span class="text-xs font-bold text-secondary">RAC 06</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">₹1,120</span>
+</button>
+<!-- 2 AC -->
+<button class="class-selector-chip active-chip flex flex-col items-start px-3 py-2 rounded-xl bg-secondary-fixed/50 shadow-sm transition-all text-left" data-class="AC 2 Tier (2A)" data-fare="₹1,610" data-status="AVL 19" data-train="12559 Shiv Ganga Express" type="button">
+<div class="flex items-center justify-between w-full gap-3">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">2A</span>
+<span class="text-xs font-bold text-tertiary">AVL 19</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold mt-0.5">₹1,610</span>
+</button>
+<!-- 1 AC -->
+<button class="class-selector-chip flex flex-col items-start px-3 py-2 rounded-xl bg-surface-container-lowest shadow-sm hover:shadow transition-all text-left" data-class="AC 1st Class (1A)" data-fare="₹2,720" data-status="AVL 06" data-train="12559 Shiv Ganga Express" type="button">
+<div class="flex items-center justify-between w-full gap-3">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">1A</span>
+<span class="text-xs font-bold text-tertiary">AVL 06</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">₹2,720</span>
+</button>
+</div>
+<!-- WhatsApp Primary Action -->
+<a class="shrink-0 px-5 py-3 rounded-xl bg-tertiary text-on-tertiary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md hover:bg-on-tertiary-fixed-variant transition-all hover:scale-[1.02] active:scale-95" href="https://wa.me/919278153247?text=Hello%20AlharamTravels%2C%20I%20want%20to%20book%2012559%20Shiv%20Ganga%20Express%20from%20Varanasi%20to%20New%20Delhi.%20Coach%3A%202A%20(AVL%2019).%20Fare%3A%20%E2%82%B91%2C610." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-lg">chat</span>
+<span>Book on WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+</main>
+<!-- Photo-Rich Destination Showcase & Local Trust Section -->
+<section class="max-w-5xl mx-auto w-full px-gutter mb-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Vignette 1: Varanasi Ghats Departure Point -->
+<div class="relative rounded-2xl overflow-hidden shadow-sm h-64 group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Panoramic peaceful sunrise view of Varanasi river ghats with classic wooden boats on the calm holy Ganges river under a warm golden sky, gentle pastel coral hues and atmospheric mist, traditional temple spires in distance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdePLqk54t6WQXsjxZpIQHw3mi5-QERsePjmlweCHZYXMk6NSGohxQsyhHWPTACmro5WBbkC9ZmOpyXBlSGHwcfgJAUQJ5Qr401V-GOGTruVyk8vm8_rVddEpMoUr4T42frXWRvTA1Vv7vbuPk_qB3eiAi6xF9JnVfuzB6Kdfad6gNr9GV2ITG1bemFKP2ohaVkz-Wvx0hC6vgsbr4d0XEC--AOiVx6ExyoSReXikq"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 flex flex-col justify-end text-on-primary">
+<span class="font-label-caps text-label-caps text-secondary-fixed uppercase tracking-wider">Starting From</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary">Varanasi Ghats &amp; Cantt</h3>
+<p class="font-body-sm text-body-sm text-on-primary/80 line-clamp-1">Airport gate desk with express doorstep assistance</p>
+</div>
+</div>
+<!-- Vignette 2: Vande Bharat Express Corridor -->
+<div class="relative rounded-2xl overflow-hidden shadow-sm h-64 group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern Indian semi-high-speed aerodynamic train speeding smoothly through lush green rural plains during afternoon twilight, pristine modern design, sleek blue and white livery, symbolizing rapid reliable rail transit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE06m-CtlFdp95qbiV1aKeNR3RXMSWUBUG61hMESobhEgrIaST5qvNQSKPI4WNAwy10ZOy8-1N0w-hYHn-EzNgeKqiP4COSrmOiwBO_vOl85el0UQ6cfp9_TYr4CYJbrCMLCSOCNPuW2AahaSb-zYGpKdSZvhvO5cggX2_88Siizw6_6nA_mq5B7epa7Ssiv8UqoPFldOzcvd6uGmSDJeM4jbRR3P6Er0eHSRx-qlS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 flex flex-col justify-end text-on-primary">
+<span class="font-label-caps text-label-caps text-secondary-fixed uppercase tracking-wider">Fast Transit Lines</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary">Vande Bharat &amp; Tejas</h3>
+<p class="font-body-sm text-body-sm text-on-primary/80 line-clamp-1">Quick confirmation for premium morning express journeys</p>
+</div>
+</div>
+<!-- Vignette 3: Kolkata / Delhi Metro Hubs -->
+<div class="relative rounded-2xl overflow-hidden shadow-sm h-64 group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Iconic architectural perspective of Howrah Bridge Kolkata in warm sunset glow with passenger trains running along the riverbank, soft cinematic twilight tones, deep blue and sunset coral lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmHoPpZeOXNfK8PP1EnryZlVJ4XQ0TXf7am4P1-UjWlJAv2ZfysftUuErr5p--IU0jwMqZ7TMx57o5kKiHs9fkKIuP_qtTHYOxrxW8TFONUTPaUrLnpRoZYbqnQBsaducA6spa5syMduyv7myVIXpCxcbU1DI81WYR869L6xzbrIU4tCY9R8sX7RlfleGf8XbHdZQUfnfX5CSwVqnr_H_rFNzthnr41pSrI7dp_FjF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 flex flex-col justify-end text-on-primary">
+<span class="font-label-caps text-label-caps text-secondary-fixed uppercase tracking-wider">Direct Terminals</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary">Kolkata &amp; New Delhi</h3>
+<p class="font-body-sm text-body-sm text-on-primary/80 line-clamp-1">Daily non-stop superfast berths with confirm priority</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 'Why Book with AlharamTravels' 2x2 Feature Bento -->
+<section class="max-w-5xl mx-auto w-full px-gutter mb-20">
+<div class="text-center max-w-2xl mx-auto mb-space-lg">
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest font-bold">Unmatched Reliability</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Why Book With AlharamTravels</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+        We eliminate IRCTC payment gateway drops, complex Tatkal timers, and waiting-list uncertainty with dedicated human verification.
+      </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Feature 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex items-start gap-space-md">
+<div class="w-14 h-14 rounded-2xl bg-secondary-fixed/50 shrink-0 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl">confirmation_number</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Instant Train Tickets</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+            Confirmed &amp; Tatkal ticket guidance with real-time seat alerts. Automated retry logic and expert agent allotment for high-demand festival rushes.
+          </p>
+<div class="flex items-center gap-2 mt-3 font-label-md text-label-md text-secondary font-semibold">
+<span>99.2% Tatkal Success Rate</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex items-start gap-space-md">
+<div class="w-14 h-14 rounded-2xl bg-primary-fixed/50 shrink-0 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">flight_takeoff</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Easy Flight Booking</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+            Direct airline inventory and lowest agent fares departing Varanasi's Lal Bahadur Shastri International Airport (VNS) to Mumbai, Bengaluru, and Gulf routes.
+          </p>
+<div class="flex items-center gap-2 mt-3 font-label-md text-label-md text-primary font-semibold">
+<span>Zero Convenience Markups</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex items-start gap-space-md">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-fixed/50 shrink-0 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-3xl">currency_exchange</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Hassle-Free Cancellation</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+            Avoid waiting 7 days for portal bank returns. Immediate UPI &amp; cash refund settlements processed directly through our airport gate desk.
+          </p>
+<div class="flex items-center gap-2 mt-3 font-label-md text-label-md text-tertiary font-semibold">
+<span>Instant UPI Reversal</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md transition-shadow flex items-start gap-space-md">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high shrink-0 flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-3xl">support_agent</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">24/7 Travel Assistance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+            Real human desk coordinators available over phone, WhatsApp, and in-person at Lal Bahadur Shastri Airport Gate. We monitor live PNR charts and platform changes for you.
+          </p>
+<div class="flex items-center gap-2 mt-3 font-label-md text-label-md text-on-surface font-semibold">
+<span>Direct Physical Counter in Varanasi</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive WhatsApp Booking Modal Popup -->
+<div class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden items-center justify-center p-4 transition-opacity duration-300" id="booking-modal-overlay">
+<div class="bg-surface-container-lowest w-full max-w-lg rounded-2xl shadow-2xl overflow-hidden flex flex-col animate-in fade-in zoom-in-95 duration-200">
+<!-- Modal Header -->
+<div class="bg-tertiary text-on-tertiary px-space-lg py-space-md flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-2xl">chat</span>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-tertiary">Confirm WhatsApp Inquiry</h4>
+<p class="font-body-sm text-body-sm text-on-tertiary/80 text-xs">Direct ticketing counter at Lal Bahadur Shastri Airport Gate, Varanasi</p>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-on-tertiary transition-colors" id="modal-close-btn" type="button">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-space-lg flex flex-col gap-space-md max-h-[819px] overflow-y-auto">
+<!-- Train Summary Tag -->
+<div class="p-3 rounded-xl bg-surface-container-low flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-bold" id="modal-train-name">12382 Poorva Express</span>
+<span class="font-label-md text-label-md text-tertiary font-bold bg-tertiary-fixed/60 px-2 py-0.5 rounded" id="modal-train-class">3A (AVL 48)</span>
+</div>
+<div class="flex items-center justify-between text-xs text-on-surface-variant">
+<span id="modal-train-route">BSB (18:50) ➔ HWH (08:05)</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold" id="modal-train-fare">₹1,020</span>
+</div>
+</div>
+<!-- Form Fields -->
+<div class="flex flex-col gap-3">
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-1">PRIMARY PASSENGER NAME</label>
+<div class="flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-low">
+<span class="material-symbols-outlined text-on-surface-variant text-lg">person</span>
+<input class="w-full bg-transparent text-sm text-on-surface focus:outline-none" id="modal-input-name" placeholder="e.g. Ramesh Chandra Verma" type="text" value="Ramesh Kumar"/>
+</div>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-1">WHATSAPP MOBILE NUMBER</label>
+<div class="flex items-center gap-2 p-2.5 rounded-xl bg-surface-container-low">
+<span class="material-symbols-outlined text-tertiary text-lg">phone_iphone</span>
+<span class="text-xs font-bold text-on-surface-variant">+91</span>
+<input class="w-full bg-transparent text-sm text-on-surface focus:outline-none font-medium" id="modal-input-phone" placeholder="92781 53247" type="tel" value="9278153247"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-1">COACH CLASS</label>
+<select class="w-full p-2.5 rounded-xl bg-surface-container-low text-xs font-semibold text-on-surface focus:outline-none" id="modal-select-coach">
+<option value="Sleeper (SL)">Sleeper (SL)</option>
+<option value="AC 3 Tier (3A)">AC 3 Tier (3A)</option>
+<option value="AC 2 Tier (2A)">AC 2 Tier (2A)</option>
+<option value="AC 1st Class (1A)">AC 1st Class (1A)</option>
+<option value="AC Chair Car (CC)">AC Chair Car (CC)</option>
+<option value="Executive Chair (EC)">Executive Chair (EC)</option>
+<option value="Second Sitting (2S)">Second Sitting (2S)</option>
+</select>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-1">BOOKING QUOTA</label>
+<select class="w-full p-2.5 rounded-xl bg-surface-container-low text-xs font-semibold text-on-surface focus:outline-none" id="modal-select-quota">
+<option value="General">General Quota (GN)</option>
+<option value="Tatkal">Tatkal Quota (CK)</option>
+<option value="Premium Tatkal">Premium Tatkal (PT)</option>
+<option value="Senior Citizen">Senior Citizen (SS)</option>
+</select>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-1">BERTH PREFERENCE</label>
+<select class="w-full p-2.5 rounded-xl bg-surface-container-low text-xs font-semibold text-on-surface focus:outline-none" id="modal-select-berth">
+<option value="No Choice">No Preference</option>
+<option value="Lower">Lower Berth</option>
+<option value="Side Lower">Side Lower (SL)</option>
+<option value="Upper">Upper Berth</option>
+</select>
+</div>
+</div>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-high/40 flex items-start gap-2 text-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary text-base shrink-0 mt-0.5">verified_user</span>
+<span>We verify IRCTC live chart availability prior to requesting payment. Official ticket PDF delivered over WhatsApp in ~5 minutes.</span>
+</div>
+<!-- Action Button -->
+<button class="w-full py-3.5 px-4 rounded-xl bg-tertiary text-on-tertiary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-lg hover:bg-on-tertiary-fixed-variant transition-all" id="modal-confirm-send" type="button">
+<span class="material-symbols-outlined text-xl">send</span>
+<span>Send Inquiry via WhatsApp</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 max-w-md bg-inverse-surface text-inverse-on-surface px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="toast-notification">
+<span class="material-symbols-outlined text-tertiary-fixed text-2xl">check_circle</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg" id="toast-title">WhatsApp Inquiry Prepared!</span>
+<span class="font-body-sm text-body-sm text-inverse-on-surface/80 text-xs" id="toast-desc">Connecting to AlharamTravels Booking Desk (+91 92781 53247)...</span>
+</div>
+</div>
+</div>
+<script>
+  (function initKashiTicketsDesk() {
+    // Elements
+    const fromInput = document.getElementById('input-from-code');
+    const fromSub = document.getElementById('input-from-name');
+    const toInput = document.getElementById('input-to-code');
+    const toSub = document.getElementById('input-to-name');
+    const swapBtn = document.getElementById('btn-swap-stations');
+    const departureLabel = document.getElementById('label-departure-date');
+    const searchBtn = document.getElementById('btn-trigger-search');
+    const routeSummary = document.getElementById('results-route-summary');
+    const resultsCount = document.getElementById('results-count-badge');
+    const datePills = document.querySelectorAll('.date-pill');
+    const routeChips = document.querySelectorAll('.quick-route-chip');
+    const classChips = document.querySelectorAll('.class-selector-chip');
+    const toast = document.getElementById('toast-notification');
+    const toastTitle = document.getElementById('toast-title');
+    const toastDesc = document.getElementById('toast-desc');
+
+    // 1. Swap Button Interaction
+    if (swapBtn) {
+      swapBtn.addEventListener('click', () => {
+        const tempCode = fromInput.value;
+        const tempName = fromSub.innerText;
+        fromInput.value = toInput.value;
+        fromSub.innerText = toSub.innerText;
+        toInput.value = tempCode;
+        toSub.innerText = tempName;
+        updateResultsHeader();
+      });
+    }
+
+    // 2. Date Quick Selectors
+    datePills.forEach((pill) => {
+      pill.addEventListener('click', (e) => {
+        datePills.forEach(p => {
+          p.classList.remove('bg-secondary', 'text-on-secondary', 'shadow-sm');
+          p.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        pill.classList.add('bg-secondary', 'text-on-secondary', 'shadow-sm');
+        departureLabel.innerText = pill.getAttribute('data-date');
+      });
+    });
+
+    // 3. Quick Route Pills
+    routeChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        fromInput.value = chip.getAttribute('data-from');
+        fromSub.innerText = chip.getAttribute('data-from-desc');
+        toInput.value = chip.getAttribute('data-to');
+        toSub.innerText = chip.getAttribute('data-to-desc');
+        updateResultsHeader();
+        triggerPulseSearch();
+      });
+    });
+
+    function updateResultsHeader() {
+      const fromShort = fromInput.value.split('-')[0].trim();
+      const toShort = toInput.value.split('-')[0].trim();
+      routeSummary.innerHTML = `Showing real-time seat availability for <span class="font-bold text-on-surface">${fromShort} ➔ ${toShort}</span> (${departureLabel.innerText})`;
+    }
+
+    function triggerPulseSearch() {
+      const container = document.getElementById('trains-container');
+      container.style.opacity = '0.4';
+      container.style.transform = 'translateY(4px)';
+      searchBtn.disabled = true;
+      searchBtn.innerHTML = '<span class="material-symbols-outlined animate-spin text-xl">progress_activity</span><span>CHECKING...</span>';
+
+      setTimeout(() => {
+        container.style.opacity = '1';
+        container.style.transform = 'translateY(0)';
+        searchBtn.disabled = false;
+        searchBtn.innerHTML = '<span class="material-symbols-outlined text-xl">train</span><span>SEARCH</span>';
+        showToast('Train Seats Updated', `Verified fresh quota berths for ${departureLabel.innerText}`);
+      }, 400);
+    }
+
+    if (searchBtn) {
+      searchBtn.addEventListener('click', () => {
+        updateResultsHeader();
+        triggerPulseSearch();
+      });
+    }
+
+    // 4. Class Selector Badges
+    classChips.forEach((chip) => {
+      chip.addEventListener('click', (e) => {
+        const parentCard = chip.closest('.train-card');
+        if (!parentCard) return;
+
+        // Reset sibling chips in same train card
+        parentCard.querySelectorAll('.class-selector-chip').forEach(c => {
+          c.classList.remove('bg-secondary-fixed/50', 'active-chip');
+          c.classList.add('bg-surface-container-lowest');
+          const fareSpan = c.querySelector('.font-body-sm');
+          if (fareSpan) fareSpan.classList.replace('font-semibold', 'font-normal');
+        });
+
+        // Activate clicked chip
+        chip.classList.remove('bg-surface-container-lowest');
+        chip.classList.add('bg-secondary-fixed/50', 'active-chip');
+        const fareSpan = chip.querySelector('.font-body-sm');
+        if (fareSpan) fareSpan.classList.replace('font-normal', 'font-semibold');
+
+      });
+    });
+
+    // 7. Toast helper
+    let toastTimeout;
+    function showToast(title, desc) {
+      clearTimeout(toastTimeout);
+      toastTitle.innerText = title;
+      toastDesc.innerText = desc;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 4200);
+    }
+  })();
+</script></main><footer class="w-full bg-surface-container-lowest mt-space-xl shadow-[0_-1px_12px_rgba(15,23,42,0.03)]"><div class="max-w-7xl mx-auto px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="AlharamTravels Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwBClW_HIu97v3NgThVv6zCiYpxyQR6t2w9WMjZB5LGxcTCRPz_a-JbJvX3C2pTvCTAe1woZZ1Waa2XYsbJ5OqFVoUfb5DZkFR-wxas5w0gOakSFO3S1B3-3-O0g85phD0_13c2WGBq8x-vi5DGUCTydggltvH2JbHcU7YJF-NEKNyORTn2aDCCPKw7Emei29HDZpCHMFtMZPcquyjPTGym8oR3aYHptJrMo-dsKt5"/><span class="font-headline-sm text-headline-sm text-on-surface">AlharamTravels</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Authorized agent booking assistance for IRCTC trains and domestic &amp; international airline journeys. Serving pilgrims, locals, and visitors from our booking desk at Lal Bahadur Shastri Airport Gate, Varanasi 221202.</p><div class="flex items-center gap-space-xs mt-space-xs"><span class="inline-flex items-center px-space-sm py-space-xs rounded-full bg-tertiary-container font-label-caps text-label-caps text-on-tertiary">IRCTC Authorized Desk</span></div></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-lg text-label-lg text-on-surface">Book Services</h4><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-on-surface cursor-pointer transition-colors">IRCTC Train Tickets</li><li class="hover:text-on-surface cursor-pointer transition-colors">Tatkal &amp; Premium Tatkal Support</li><li class="hover:text-on-surface cursor-pointer transition-colors">Domestic Flight Bookings</li><li class="hover:text-on-surface cursor-pointer transition-colors">International Connections</li><li class="hover:text-on-surface cursor-pointer transition-colors">Varanasi Ghat &amp; Temple Group Tours</li></ul></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-lg text-label-lg text-on-surface">Quick Links</h4><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-on-surface cursor-pointer transition-colors"><a data-path="my-inquiries" href="inquiry.html">My Inquiries &amp; Status</a></li><li class="hover:text-on-surface cursor-pointer transition-colors">PNR Live Status Checker</li><li class="hover:text-on-surface cursor-pointer transition-colors">Refund &amp; Cancellation Policy</li><li class="hover:text-on-surface cursor-pointer transition-colors">WhatsApp Instant Desk</li><li class="hover:text-on-surface cursor-pointer transition-colors">Frequently Asked Questions</li></ul></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-lg text-label-lg text-on-surface">24/7 Helpline &amp; Office</h4><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-body-lg shrink-0">location_on</span><span>Lal Bahadur Shastri Airport Gate, Varanasi, Uttar Pradesh 221202</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-body-lg shrink-0">call</span><span>+91 92781 53247</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-body-lg shrink-0">mail</span><span>support@alharamtravels.com</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-body-lg shrink-0">schedule</span><span>Desk Open: 06:00 AM - 11:00 PM IST</span></div></div></div></div><div class="mt-space-xl pt-space-lg bg-surface-container-low/40 rounded-xl px-space-md py-space-sm flex flex-col sm:flex-row items-center justify-between gap-space-sm text-center sm:text-left"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2026 AlharamTravels. All rights reserved. Registered travel booking facilitator.</p><div class="flex items-center gap-space-md font-label-md text-label-md text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">Privacy Policy</span><span class="hover:text-on-surface cursor-pointer">Terms of Booking</span><span class="hover:text-on-surface cursor-pointer">IRCTC Guidelines</span></div></div></div></footer></body></html>
